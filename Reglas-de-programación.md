@@ -7,27 +7,26 @@
     * **Screaming Snake Case:** Se usara para las variables y atributos constantes
     * **Pascal Case:**  Se usara para el nombre de las clases.
 * **Evitar Código Duplicado:** Evita la duplicación de código siempre que sea posible. Si encuentras código repetido, considéralo una señal de que podría necesitar refactorización.
-* **Boy Scouting Principle: ** Deja el codigo en el que estas trabajando mejor de lo que te lo encontraste.
+* **Boy Scouting Principle:** Deja el codigo en el que estas trabajando mejor de lo que te lo encontraste.
 
 
 ## Reglas Controladores
 * Evitar dejar `echo` o logs en los controladores a no ser que sean informativos. Evitar dejar logs de debugging
-* **Principio de Responsabilidad Única (SRP): ** Aplica el principio SRP, lo que significa que cada controlador debe tener una única responsabilidad. Evita que los controladores se vuelvan demasiado grandes y difíciles de mantener.
+* **Principio de Responsabilidad Única (SRP):** Aplica el principio SRP, lo que significa que cada controlador debe tener una única responsabilidad. Evita que los controladores se vuelvan demasiado grandes y difíciles de mantener.
 * **Evitar Lógica de Negocio Compleja:** Evita incluir lógica de negocio compleja en los controladores. Considera mover la lógica a clases de servicio dedicadas.
-* **Validación de Datos: ** No dejar la validacion de datos dentro de los controladores. En su efecto mueve las validaciones al modelo o realiza la validación de datos en los formularios y solicitudes antes de procesarlos en el controlador. Puedes utilizar solicitudes de validación de Laravel para esto.
-* 
+* **Validación de Datos:** No dejar la validacion de datos dentro de los controladores. En su efecto mueve las validaciones al modelo o realiza la validación de datos en los formularios y solicitudes antes de procesarlos en el controlador. Puedes utilizar solicitudes de validación de Laravel para esto.
 
 ## Reglas Vista
 * Toda vista debe extender del layout app
 * Todas las vistas deben ser Blade. 
-* **Separación de la Lógica: ** Mantén la lógica de presentación (HTML, Blade) separada de la lógica de aplicación en tus vistas. Evita la lógica de PHP en las vistas siempre que sea posible.
-* **Utilizar Directivas Blade: ** Aprovecha las directivas Blade de Laravel para simplificar la presentación de datos en las vistas. Esto incluye @if, @foreach, @include, etc.
-* **Componentes Blade: ** Utiliza componentes Blade para reutilizar bloques de código HTML y mantener vistas limpias y legibles.
+* **Separación de la Lógica:** Mantén la lógica de presentación (HTML, Blade) separada de la lógica de aplicación en tus vistas. Evita la lógica de PHP en las vistas siempre que sea posible.
+* **Utilizar Directivas Blade:** Aprovecha las directivas Blade de Laravel para simplificar la presentación de datos en las vistas. Esto incluye @if, @foreach, @include, etc.
+* **Componentes Blade:** Utiliza componentes Blade para reutilizar bloques de código HTML y mantener vistas limpias y legibles.
 
 ## Reglas Rutas
 * Toda ruta debe estar asociada a un controlador. 
-* **Nombres de Rutas Descriptivos: ** Da nombres descriptivos a tus rutas. Esto mejora la legibilidad y facilita el mantenimiento.
-* **Grupos de Rutas: ** Agrupa rutas relacionadas en grupos utilizando el método Route::group(). Esto permite aplicar middleware y otros atributos de manera eficiente.
-* **Rutas con Parámetros: ** Utiliza rutas con parámetros para capturar datos dinámicos en la URL, en lugar de crear rutas separadas para cada elemento.
-* **Middleware Específico por Ruta: ** Asigna middleware específico a rutas que lo requieran, en lugar de aplicar el mismo middleware a todas las rutas.
+* **Nombres de Rutas Descriptivos:** Da nombres descriptivos a tus rutas. Esto mejora la legibilidad y facilita el mantenimiento.
+* **Grupos de Rutas:** Agrupa rutas relacionadas en grupos utilizando el método Route::group(). Esto permite aplicar middleware y otros atributos de manera eficiente.
+* **Rutas con Parámetros:** Utiliza rutas con parámetros para capturar datos dinámicos en la URL, en lugar de crear rutas separadas para cada elemento.
+* **Middleware Específico por Ruta:** Asigna middleware específico a rutas que lo requieran, en lugar de aplicar el mismo middleware a todas las rutas.
 
