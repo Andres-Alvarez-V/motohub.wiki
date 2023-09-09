@@ -3,7 +3,7 @@
 * **Evitar comentarios**: En la medida de lo posible evita comentar mucho el codigo, el codigo de por si se debe entender con tan solo leer el codigo, en caso de que sea necesario agregar algun comentario asegurate de cumplir con lo siguiente:
     * **Comentarios Significativos:** Asegúrate de que el código esté documentado adecuadamente con comentarios significativos. Describe la funcionalidad, propósito y cualquier información importante sobre las variables y métodos.
 * **Nomenclatura de Variables y Métodos:** 
-    * **camelCase: ** Los nombres de metodos y atributos usaran este estandar.
+    * **camelCase:** Los nombres de metodos y atributos usaran este estandar.
     * **Screaming Snake Case:** Se usara para las variables y atributos constantes
     * **Pascal Case:**  Se usara para el nombre de las clases.
 * **Evitar Código Duplicado:** Evita la duplicación de código siempre que sea posible. Si encuentras código repetido, considéralo una señal de que podría necesitar refactorización.
