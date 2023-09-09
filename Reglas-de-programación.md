@@ -1,16 +1,33 @@
 ## Reglas Generales
-* Las variables constantes que se usan dentro de la aplicacion deben estar configuradas en `\config\constants.php`, con el proposito de poder escalar la aplicacion sin tener valores quemados. `CONSTANTS ES DISTINTO A LAS VARIABLES DE ENTORNO DE LA APLICACION`.
+* **Constants:** Las variables constantes que se usan dentro de la aplicacion deben estar configuradas en `\config\constants.php`, con el proposito de poder escalar la aplicacion sin tener valores quemados. `CONSTANTS ES DISTINTO A LAS VARIABLES DE ENTORNO DE LA APLICACION`.
 * **Evitar comentarios**: En la medida de lo posible evita comentar mucho el codigo, el codigo de por si se debe entender con tan solo leer el codigo, en caso de que sea necesario agregar algun comentario asegurate de cumplir con lo siguiente:
-    * Comentarios Significativos: Asegúrate de que el código esté documentado adecuadamente con comentarios significativos. Describe la funcionalidad, propósito y cualquier información importante sobre las variables y métodos.
+    * **Comentarios Significativos:** Asegúrate de que el código esté documentado adecuadamente con comentarios significativos. Describe la funcionalidad, propósito y cualquier información importante sobre las variables y métodos.
+* **Nomenclatura de Variables y Métodos:** 
+    * **camelCase: ** Los nombres de metodos y atributos usaran este estandar.
+    * **Screaming Snake Case:** Se usara para las variables y atributos constantes
+    * **Pascal Case:**  Se usara para el nombre de las clases.
+* **Evitar Código Duplicado:** Evita la duplicación de código siempre que sea posible. Si encuentras código repetido, considéralo una señal de que podría necesitar refactorización.
+* **Boy Scouting Principle: ** Deja el codigo en el que estas trabajando mejor de lo que te lo encontraste.
+
 
 ## Reglas Controladores
 * Evitar dejar `echo` o logs en los controladores a no ser que sean informativos. Evitar dejar logs de debugging
+* **Principio de Responsabilidad Única (SRP): ** Aplica el principio SRP, lo que significa que cada controlador debe tener una única responsabilidad. Evita que los controladores se vuelvan demasiado grandes y difíciles de mantener.
+* **Evitar Lógica de Negocio Compleja:** Evita incluir lógica de negocio compleja en los controladores. Considera mover la lógica a clases de servicio dedicadas.
+* **Validación de Datos: ** No dejar la validacion de datos dentro de los controladores. En su efecto mueve las validaciones al modelo o realiza la validación de datos en los formularios y solicitudes antes de procesarlos en el controlador. Puedes utilizar solicitudes de validación de Laravel para esto.
 * 
+
 ## Reglas Vista
 * Toda vista debe extender del layout app
 * Todas las vistas deben ser Blade. 
-* No se puede incluir codigo `php` dentro de una vista, en su efecto usar las cualidades de blade
-* 
+* **Separación de la Lógica: ** Mantén la lógica de presentación (HTML, Blade) separada de la lógica de aplicación en tus vistas. Evita la lógica de PHP en las vistas siempre que sea posible.
+* **Utilizar Directivas Blade: ** Aprovecha las directivas Blade de Laravel para simplificar la presentación de datos en las vistas. Esto incluye @if, @foreach, @include, etc.
+* **Componentes Blade: ** Utiliza componentes Blade para reutilizar bloques de código HTML y mantener vistas limpias y legibles.
+
 ## Reglas Rutas
 * Toda ruta debe estar asociada a un controlador. 
+* **Nombres de Rutas Descriptivos: ** Da nombres descriptivos a tus rutas. Esto mejora la legibilidad y facilita el mantenimiento.
+* **Grupos de Rutas: ** Agrupa rutas relacionadas en grupos utilizando el método Route::group(). Esto permite aplicar middleware y otros atributos de manera eficiente.
+* **Rutas con Parámetros: ** Utiliza rutas con parámetros para capturar datos dinámicos en la URL, en lugar de crear rutas separadas para cada elemento.
+* **Middleware Específico por Ruta: ** Asigna middleware específico a rutas que lo requieran, en lugar de aplicar el mismo middleware a todas las rutas.
 
