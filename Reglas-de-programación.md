@@ -18,6 +18,7 @@
 * **Validación de Datos:** No dejar la validacion de datos dentro de los controladores. En su efecto mueve las validaciones al modelo o realiza la validación de datos en los formularios y solicitudes antes de procesarlos en el controlador. Puedes utilizar solicitudes de validación de Laravel para esto.
 
 ## Reglas Vista
+* No repetir codigo en las vistas, procurar usar plantillas.
 * Todas las vistas deben ser Blade. 
 * **Separación de la Lógica:** Mantén la lógica de presentación (HTML, Blade) separada de la lógica de aplicación en tus vistas. Evita la lógica de PHP en las vistas siempre que sea posible.
 * **Utilizar Directivas Blade:** Aprovecha las directivas Blade de Laravel para simplificar la presentación de datos en las vistas. Esto incluye @if, @foreach, @include, etc.
