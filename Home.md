@@ -10,6 +10,23 @@ Con MotoHub, no solo obtendrás acceso a una amplia variedad de motocicletas, si
 
 MotoHub es tu compañero confiable en el emocionante viaje hacia la elección y adquisición de tu próxima moto. Ya sea que seas un novato curioso o un veterano experimentado, MotoHub está aquí para brindarte la mejor experiencia de compra de motocicletas y conocimientos en un solo lugar.
 
+### Alcance del Proyecto:
+El proyecto incluye el desarrollo de una plataforma en línea que ofrece un vasto catálogo de motocicletas de diferentes marcas y modelos. Además, se integran funcionalidades que permiten a los usuarios explorar las especificaciones técnicas y características únicas de cada moto. También se incluye una función de datos en tiempo real que proporciona información sobre la distribución de motos por tipo y marca en diferentes regiones, presentada de manera visual a través de un mapa interactivo.
+
+### Actores Involucrados:
+* Usuarios y Futuros Propietarios: Personas interesadas en adquirir motocicletas, desde novatos curiosos hasta veteranos experimentados en el mundo de las motos.
+* MotoHub: El equipo de desarrollo y gestión de la plataforma MotoHub, encargado de crear y mantener la plataforma, garantizando una experiencia óptima para los usuarios.
+
+### Beneficio de la Propuesta:
+
+La propuesta de MotoHub ofrece varios beneficios significativos:
+
+* Experiencia Personalizada: Los usuarios pueden explorar un amplio catálogo de motocicletas de diversas marcas, facilitando la elección de la moto que mejor se adapte a sus necesidades y preferencias.
+
+* Acceso a Datos en Tiempo Real: Los usuarios tienen acceso a datos actualizados sobre la distribución de motos por tipo y marca en su área, lo que les permite tomar decisiones informadas antes de comprar una moto.
+
+* Facilita la Compra de Motocicletas: MotoHub proporciona una experiencia de compra integral y conveniente al integrar información detallada sobre las motos y funcionalidades interactivas, simplificando así el proceso de elección y adquisición de una motocicleta.
+
 ### Integrantes:
 * Andres Camilo Alvarez Vasquez
 * Felipe Arredondo Giraldo
