@@ -19,3 +19,5 @@ MotoHub es tu compañero confiable en el emocionante viaje hacia la elección y 
 * [Entregable](https://github.com/Andres-Alvarez-V/motohub/wiki/Entregable)
 * [Guía de estilo de programación](https://github.com/Andres-Alvarez-V/motohub/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
 * [Reglas de programación](https://github.com/Andres-Alvarez-V/motohub/wiki/Reglas-de-programaci%C3%B3n)
+* [Pantallazos](https://github.com/Andres-Alvarez-V/motohub/wiki/Pantallazos)
+* [Funcionalidades interesantes](https://github.com/Andres-Alvarez-V/motohub/wiki/Funcionalidades-interesantes)
