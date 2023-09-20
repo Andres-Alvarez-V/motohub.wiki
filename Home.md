@@ -27,7 +27,9 @@ El proyecto incluye el desarrollo de una plataforma en línea que ofrece un vast
 
 * Curiosos y Aficionados al Mundo de las Motos:
 	* Personas interesadas en aprender más sobre el mundo de las motocicletas, incluso si no tienen planes inmediatos de adquirir una.
+
   * Individuos que deseen explorar el amplio catálogo de motocicletas y conocer más sobre las opciones disponibles en el mercado.
+
 * MotoHub: El equipo de desarrollo y gestión de la plataforma MotoHub, encargado de crear y mantener la plataforma, garantizando una experiencia óptima para los usuarios.
 
 ### Beneficio de la Propuesta:
