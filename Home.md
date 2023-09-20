@@ -15,8 +15,11 @@ El proyecto incluye el desarrollo de una plataforma en línea que ofrece un vast
 
 ### Actores Involucrados:
 * Enthusiastas Actuales de Motocicletas:
+
 	* Personas que ya poseen motocicletas y desean explorar opciones para una posible actualización o cambio de modelo.
+
         * Personas interesadas en obtener información detallada sobre especificaciones técnicas, características y comparaciones entre diferentes motocicletas.
+
 
 * Nuevos Propietarios Potenciales de Motocicletas:
 	* Individuos que están considerando comprar una motocicleta por primera vez y necesitan información para tomar decisiones informadas.
