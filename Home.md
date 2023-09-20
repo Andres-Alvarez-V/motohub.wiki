@@ -14,7 +14,7 @@ MotoHub es tu compañero confiable en el emocionante viaje hacia la elección y 
 El proyecto incluye el desarrollo de una plataforma en línea que ofrece un vasto catálogo de motocicletas de diferentes marcas y modelos. Además, se integran funcionalidades que permiten a los usuarios explorar las especificaciones técnicas y características únicas de cada moto. También se incluye una función de datos en tiempo real que proporciona información sobre la distribución de motos por tipo y marca en diferentes regiones, presentada de manera visual a través de un mapa interactivo.
 
 ### Actores Involucrados:
-* Enthusiastas Actuales de Motocicletas:
+* Entusiastas Actuales de Motocicletas:
 
 	* Personas que ya poseen motocicletas y desean explorar opciones para una posible actualización o cambio de modelo.
 
