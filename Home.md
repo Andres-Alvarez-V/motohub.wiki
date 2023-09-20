@@ -18,7 +18,7 @@ El proyecto incluye el desarrollo de una plataforma en línea que ofrece un vast
 
 	* Personas que ya poseen motocicletas y desean explorar opciones para una posible actualización o cambio de modelo.
 
-      * Personas interesadas en obtener información detallada sobre especificaciones técnicas, características y comparaciones entre diferentes motocicletas.
+    * Personas interesadas en obtener información detallada sobre especificaciones técnicas, características y comparaciones entre diferentes motocicletas.
 
 
 * Nuevos Propietarios Potenciales de Motocicletas:
