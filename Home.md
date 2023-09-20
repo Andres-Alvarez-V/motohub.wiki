@@ -21,10 +21,12 @@ El proyecto incluye el desarrollo de una plataforma en línea que ofrece un vast
         * Personas interesadas en obtener información detallada sobre especificaciones técnicas, características y comparaciones entre diferentes motocicletas.
 
 * Nuevos Propietarios Potenciales de Motocicletas:
+
 	* Individuos que están considerando comprar una motocicleta por primera vez y necesitan información para tomar decisiones informadas.
 	* Personas que buscan explorar variedad de modelos y marcas para encontrar la motocicleta que se adapte a sus necesidades y preferencias.
 
 * Curiosos y Aficionados al Mundo de las Motos:
+
 	* Personas interesadas en aprender más sobre el mundo de las motocicletas, incluso si no tienen planes inmediatos de adquirir una.
         * Individuos que deseen explorar el amplio catálogo de motocicletas y conocer más sobre las opciones disponibles en el mercado.
 
