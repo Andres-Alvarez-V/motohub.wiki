@@ -36,7 +36,7 @@
 *  **Métodos de acceso:** Cada atributo del modelo debe tener métodos de acceso (**getters**) y, si es necesario, métodos de establecimiento (**setters**).
 *  **Relaciones:** Si el modelo tiene relaciones con otros modelos, debes definir métodos que describan esas relaciones. Sigue el formato de Laravel para definir relaciones, y proporciona comentarios descriptivos:
 
-```php
+  ```php
 
 public function relacion(): BelongsTo
 {
@@ -52,4 +52,4 @@ public function setRelacion(OtroModelo $otroModelo): void
 {
     $this->relacion = $otroModelo;
 }
-```
+  ```
