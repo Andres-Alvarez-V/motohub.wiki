@@ -54,3 +54,10 @@ public function setRelacion(OtroModelo $otroModelo): void
 }
   ```
 *  **Atributos protegidos:** Define los atributos que son asignables masivamente en el modelo utilizando la propiedad $fillable en el modelo. Esto es importante para la seguridad y la funcionalidad de Eloquent.
+
+## Reglas migraciones
+
+* **Estructura de clase coherente:** Sigue una estructura coherente para las clases de migración. Por lo general, Laravel utiliza la clase anónima return new class extends Migration. Mantén este formato y asegúrate de que las funciones up y down estén claramente definidas.
+*  **Uso de tipos de columnas adecuados:** Utiliza los tipos de columna apropiados para los datos que se almacenarán en la base de datos. Por ejemplo, utiliza string para campos de texto, integer para enteros, double para números decimales, y así sucesivamente.
+*  **Claves foráneas coherentes:** Define las claves foráneas de manera coherente utilizando foreignId('columna_id')->references('id')->on('tabla'). Esto asegura que las relaciones de base de datos se establezcan correctamente.
+* **Evita SQL crudo:** Evita el uso de SQL crudo en las migraciones. En su lugar, utiliza las funciones proporcionadas por Laravel para definir la estructura de la base de datos.
