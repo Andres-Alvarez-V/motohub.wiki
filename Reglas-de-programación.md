@@ -53,3 +53,4 @@ public function setRelacion(OtroModelo $otroModelo): void
     $this->relacion = $otroModelo;
 }
   ```
+*  **Atributos protegidos:** Define los atributos que son asignables masivamente en el modelo utilizando la propiedad $fillable en el modelo. Esto es importante para la seguridad y la funcionalidad de Eloquent.
