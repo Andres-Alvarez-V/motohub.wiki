@@ -16,6 +16,9 @@
 * **Principio de Responsabilidad Única (SRP):** Aplica el principio SRP, lo que significa que cada controlador debe tener una única responsabilidad. Evita que los controladores se vuelvan demasiado grandes y difíciles de mantener.
 * **Evitar Lógica de Negocio Compleja:** Evita incluir lógica de negocio compleja en los controladores. Considera mover la lógica a clases de servicio dedicadas.
 * **Validación de Datos:** No dejar la validacion de datos dentro de los controladores. En su efecto mueve las validaciones al modelo o realiza la validación de datos en los formularios y solicitudes antes de procesarlos en el controlador. Puedes utilizar solicitudes de validación de Laravel para esto.
+*  **Minimiza la cantidad de consultas a la base de datos:** Evita realizar múltiples consultas a la base de datos en un solo método del controlador. En su lugar, utiliza las relaciones definidas en los modelos Eloquent para cargar datos relacionados de manera eficiente.
+* **Filtros de autorización y autenticación:** Utiliza los filtros de autorización y autenticación de Laravel para proteger las rutas o métodos que requieran autenticación o autorización. Esto separa claramente la lógica de seguridad del controlador.
+* **Manejo de rutas:** Evita definir rutas directamente en el controlador. Las rutas deben estar definidas en archivos de rutas o en clases de controladores específicas para rutas.
 
 ## Reglas Vista
 * No repetir codigo en las vistas, procurar usar plantillas.
