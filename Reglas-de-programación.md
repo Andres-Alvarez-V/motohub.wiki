@@ -31,3 +31,25 @@
 * **Rutas con Parámetros:** Utiliza rutas con parámetros para capturar datos dinámicos en la URL, en lugar de crear rutas separadas para cada elemento.
 * **Middleware Específico por Ruta:** Asigna middleware específico a rutas que lo requieran, en lugar de aplicar el mismo middleware a todas las rutas.
 
+## Reglas modelos
+*  **Comentarios de encabezado:** Cada modelo debe tener un comentario de encabezado con los atributos relacionados al modelo. Enumera los atributos del modelo y describa brevemente su proposito.
+*  **Métodos de acceso:** Cada atributo del modelo debe tener métodos de acceso (**getters**) y, si es necesario, métodos de establecimiento (**setters**).
+*  **Relaciones:** Si el modelo tiene relaciones con otros modelos, debes definir métodos que describan esas relaciones. Sigue el formato de Laravel para definir relaciones, y proporciona comentarios descriptivos:
+
+```php
+
+public function relacion(): BelongsTo
+{
+    return $this->belongsTo(OtroModelo::class);
+}
+
+public function getRelacion(): OtroModelo
+{
+    return $this->relacion;
+}
+
+public function setRelacion(OtroModelo $otroModelo): void
+{
+    $this->relacion = $otroModelo;
+}
+```
